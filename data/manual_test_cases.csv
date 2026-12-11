@@ -1,0 +1,21 @@
+descripcion,categoria_esperada,tipo
+Cada vez que reinicio el router recuperamos Internet durante un rato,Redes,claro
+La sede de pruebas puede hacer ping al router pero no al servidor de la otra subred,Redes,claro
+Mi celular navega con datos pero pierde acceso al conectarlo al Wi-Fi de la oficina,Redes,claro
+El programa de nómina se congela cuando intento revisar una liquidación,Software,claro
+La app de compras muestra los importes en otra moneda después del último parche,Software,claro
+No puedo instalar el editor de diagramas porque el asistente se queda a la mitad,Software,claro
+La pantalla se vuelve negra cuando muevo el conector del monitor,Hardware,claro
+Huele a quemado al encender la torre y la fuente hace un ruido fuerte,Hardware,claro
+Se cayó el teclado y ya no funciona la tecla de retroceso en ningún equipo,Hardware,claro
+Un correo que imita a recursos humanos envió un enlace para robar contraseñas,Seguridad,claro
+El antivirus detectó malware en el adjunto y lo aisló,Seguridad,claro
+La bitácora de accesos muestra que una cuenta privilegiada entró sin autorización,Seguridad,claro
+El motor SQL devuelve un interbloqueo al actualizar dos tablas,Base de datos,claro
+El procedimiento almacenado falla al recuperar facturas con un parámetro nulo,Base de datos,claro
+Las filas nuevas no aparecen en la réplica de la base de datos,Base de datos,claro
+No conecta el sistema con el servidor,,ambiguo
+El equipo se queda esperando y no aparece ningún mensaje,,ambiguo
+No se puede abrir el archivo,,ambiguo
+Hola ¿qué tiempo hará mañana?,,fuera_de_dominio
+¿Cuánto tarda en germinar una semilla de albahaca?,,fuera_de_dominio
