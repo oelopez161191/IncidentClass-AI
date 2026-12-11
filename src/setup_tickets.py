@@ -29,11 +29,20 @@ CREATE TABLE IF NOT EXISTS tickets (
 """
 
 
+def generate_app_password() -> str:
+    groups = (string.ascii_lowercase, string.ascii_uppercase, string.digits, "_-")
+    alphabet = "".join(groups)
+    generator = secrets.SystemRandom()
+    characters = [generator.choice(group) for group in groups]
+    characters.extend(generator.choice(alphabet) for _ in range(36))
+    generator.shuffle(characters)
+    return "".join(characters)
+
+
 def configure(root_password: str) -> None:
     if CONFIG.exists():
         raise FileExistsError("Ya existe .streamlit/secrets.toml. Se conserva su configuración.")
-    alphabet = string.ascii_letters + string.digits + "_-"
-    app_password = "Ac1!" + "".join(secrets.choice(alphabet) for _ in range(36))
+    app_password = generate_app_password()
     with (
         closing(MySQLdb.connect(host="127.0.0.1", user="root", password=root_password, connect_timeout=5)) as admin,
         closing(admin.cursor()) as cursor,
