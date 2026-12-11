@@ -1,0 +1,161 @@
+descripcion,categoria,gravedad,grupo
+El único enlace de emergencias cayó; ninguna sede puede despachar ambulancias y el respaldo no levanta.,Redes,1,enlace
+La falla del enlace dejó a todo el turno de ventas sin comunicación remota y hay pedidos para hoy.,Redes,2,enlace
+El enlace intermitente retrasa a dos analistas; pueden terminar sus tareas usando otra conexión.,Redes,3,enlace
+El panel muestra una pequeña variación de latencia en el enlace de pruebas; pedimos revisarla en mantenimiento.,Redes,4,enlace
+La red inalámbrica clínica se apagó en todas las salas y los equipos ya no reciben alertas de pacientes; no hay red alternativa.,Redes,1,wifi
+El wifi del almacén dejó inoperantes quince lectores y el despacho de esta mañana está atrasado.,Redes,2,wifi
+Mi portátil pierde señal en la sala; en el escritorio sigo conectado por cable.,Redes,3,wifi
+Quiero revisar el nombre visible del wifi de invitados en la próxima visita técnica.,Redes,4,wifi
+Todas las VPN de la central de coordinación dejaron de funcionar en una emergencia; los operadores no pueden entrar por otro medio.,Redes,1,vpn
+El equipo remoto de finanzas no entra por VPN y tiene que completar el cierre del día.,Redes,2,vpn
+"La VPN de un analista falla desde su portátil, pero puede trabajar presencialmente hasta que revisen el cliente.",Redes,3,vpn
+La pantalla informativa de VPN muestra el logotipo anterior; puede actualizarse el mes próximo.,Redes,4,vpn
+"El DNS interno dejó incomunicados todos los sistemas de atención de la central durante operaciones en vivo, sin resolución de respaldo.",Redes,1,dns
+La sede entera no resuelve el portal de trabajo desde el cambio DNS; el turno no puede tramitar expedientes.,Redes,2,dns
+Un nombre DNS de pruebas ya no resuelve desde mi estación; por dirección directa puedo seguir validando.,Redes,3,dns
+Hay nombres DNS obsoletos en el entorno de demostración; podemos limpiarlos en la ventana programada.,Redes,4,dns
+Una VLAN aislada dejó a toda la central sin control de alarmas físicas; los avisos activos ya no llegan y no hay enlace alterno.,Redes,1,segmento
+La VLAN recién modificada bloqueó los terminales de facturación de dos plantas; el equipo de caja está detenido.,Redes,2,segmento
+Mi impresora de oficina quedó fuera del segmento; puedo usar la impresora de recepción mientras lo corrigen.,Redes,3,segmento
+Hace falta actualizar el inventario de VLAN tras la última reorganización; ningún usuario perdió acceso.,Redes,4,segmento
+La central IP de llamadas de emergencia está caída y ninguna extensión recibe o deriva avisos urgentes; no queda otro canal.,Redes,1,telefonia
+Los teléfonos IP de soporte no reciben llamadas en varios puestos y el turno necesita atender la cola hoy.,Redes,2,telefonia
+Una extensión corta el audio al transferir; el operador puede devolver llamadas desde otra extensión.,Redes,3,telefonia
+El saludo de identificación en una extensión de laboratorio quedó desactualizado; sin efecto en llamadas.,Redes,4,telefonia
+El servidor DHCP dejó sin red los equipos de toda la planta y se perdió el control de líneas activas; no existe conmutación.,Redes,1,asignacion_ip
+Las estaciones nuevas de un turno entero no reciben IP y quedan bloqueadas para la apertura de la sucursal.,Redes,2,asignacion_ip
+Mi equipo no tomó IP tras una actualización; otro puerto me permite continuar la jornada.,Redes,3,asignacion_ip
+El inventario de rangos DHCP tiene una descripción poco clara; podemos corregirla cuando corresponda.,Redes,4,asignacion_ip
+Un cambio de rutas aisló el sistema de pagos en todas las sedes y las operaciones esenciales están paradas sin una ruta de respaldo.,Redes,1,rutas
+La red de tres sucursales no alcanza inventario hoy y los responsables no pueden confirmar envíos a tiempo.,Redes,2,rutas
+Una ruta de pruebas tiene pérdida ocasional; tengo acceso utilizable por el segmento secundario.,Redes,3,rutas
+La etiqueta de una ruta antigua sigue en el diagrama; no afecta la comunicación.,Redes,4,rutas
+El sistema central de cobros se cerró en todas las cajas y la operación quedó paralizada sin un medio alternativo de facturar.,Software,1,facturacion
+El programa de facturación falla al emitir el cierre fiscal de hoy; la oficina tiene la entrega detenida.,Software,2,facturacion
+Una factura de ejemplo da error al exportar; puedo imprimirla para continuar con la comprobación.,Software,3,facturacion
+El título de la ventana de facturación tiene una falta ortográfica y funciona bien.,Software,4,facturacion
+El software de ingreso clínico deja en blanco las fichas durante todas las admisiones actuales; se suspendió la atención y el respaldo no está disponible.,Software,1,formularios
+El formulario de altas no guarda para todo el equipo de personal y hay incorporaciones que procesar esta tarde.,Software,2,formularios
+Un desplegable de mi formulario no muestra un valor; tengo otro formulario para tramitarlo.,Software,3,formularios
+El formulario de ejemplo tiene campos desalineados; podemos pulirlo en el próximo ciclo.,Software,4,formularios
+El programa de despacho de emergencias dejó de asignar unidades en todos los puestos y el servicio vital está suspendido sin alternativa.,Software,1,despacho_app
+La aplicación de despachos falla al generar guías para todos los pedidos del turno; hay entregas venciendo hoy.,Software,2,despacho_app
+El programa falla al exportar un envío de muestra; puedo generar su guía desde el listado.,Software,3,despacho_app
+"El botón de imprimir guías quedó con un icono poco claro, pero sigue funcionando.",Software,4,despacho_app
+La aplicación de control de procesos ya no abre los archivos operativos de ninguna línea y la producción quedó parada sin una copia utilizable.,Software,1,archivos_app
+Varios contables no pueden abrir los documentos de conciliación justo antes del cierre de nómina.,Software,2,archivos_app
+El editor pierde el formato de una plantilla. Puedo trabajar con una copia en otro formato.,Software,3,archivos_app
+Quiero alinear el encabezado de una plantilla de ejemplo; es un detalle visual sin incidencia operativa.,Software,4,archivos_app
+La última actualización impide iniciar el software esencial de todas las terminales de atención; no hay una versión de respaldo disponible.,Software,1,version
+El parche bloqueó la herramienta de inventario para todo el turno y hay un conteo que vence hoy.,Software,2,version
+Solo mi cliente de escritorio dejó de iniciar; la versión web me permite continuar.,Software,3,version
+"La etiqueta de versión que se ve en Acerca de quedó anticuada, pero la aplicación opera bien.",Software,4,version
+El módulo de avisos dejó de emitir alertas de seguridad industrial para todas las líneas activas y no tenemos un mecanismo alterno.,Software,1,notificaciones
+El módulo no avisa al equipo sobre las entregas pendientes y tiene varias que completar antes del fin del turno.,Software,2,notificaciones
+Los recordatorios de mi perfil llegan tarde; reviso la bandeja manualmente.,Software,3,notificaciones
+Los avisos de un ambiente de pruebas usan el color anterior; conviene ajustarlo más adelante.,Software,4,notificaciones
+Una falla de la agenda central borró todas las citas de atención inmediata activas; el servicio está detenido y no tenemos otra agenda utilizable.,Software,1,calendario
+La agenda no permite registrar los turnos de varios equipos para la operación de mañana y vence hoy.,Software,2,calendario
+Mi calendario duplica un evento local; puedo consultar el libro compartido hasta corregirlo.,Software,3,calendario
+El texto del calendario de prueba aparece con la fecha en un formato distinto del preferido.,Software,4,calendario
+El servicio de sincronización detuvo el sistema central de control de producción y ninguna estación puede operar con datos vigentes; el respaldo falló.,Software,1,sincronizacion_app
+La sincronización de inventario se detuvo para todas las sucursales y el equipo no puede hacer los cierres del turno.,Software,2,sincronizacion_app
+Los cambios de mi cliente se retrasan. Puedo trabajar desde la versión de escritorio mientras tanto.,Software,3,sincronizacion_app
+El panel de sincronización conserva un texto de ayuda viejo en una vista interna.,Software,4,sincronizacion_app
+Se quemó la fuente del único controlador de seguridad de la planta; todo el proceso está detenido y no hay equipo de respaldo.,Hardware,1,alimentacion
+La estación que imprime etiquetas para todos los pedidos dejó de encender y bloquea el despacho de esta tarde.,Hardware,2,alimentacion
+"Mi torre no enciende, pero tengo un portátil prestado para acabar las tareas.",Hardware,3,alimentacion
+La carcasa de una fuente retirada está rayada; se puede cambiar en el siguiente inventario.,Hardware,4,alimentacion
+Falló físicamente el almacenamiento del único servidor clínico; todas las estaciones quedaron sin expedientes activos y no hay reemplazo operativo.,Hardware,1,almacenamiento
+El disco de la estación de edición se dañó con los archivos que el equipo debe entregar hoy.,Hardware,2,almacenamiento
+"Un disco externo se desconecta, pero los archivos necesarios también están en otra unidad que funciona.",Hardware,3,almacenamiento
+"Un disco de laboratorio hace más ruido de lo habitual, sin errores; revisar cuando el equipo quede libre.",Hardware,4,almacenamiento
+El panel físico de control de toda la planta quedó negro y los operadores no ven alertas activas; el panel de repuesto tampoco enciende.,Hardware,1,pantalla
+Los monitores del puesto de control de despachos no encienden y se acumulan las salidas previstas hoy.,Hardware,2,pantalla
+Mi pantalla parpadea; el monitor secundario funciona y puedo continuar.,Hardware,3,pantalla
+El marco del monitor de reserva está decolorado; no afecta la imagen.,Hardware,4,pantalla
+La UPS del centro de comunicaciones falló y todos los equipos de emergencias quedaron apagados tras un corte; no tenemos alimentación de respaldo.,Hardware,1,energia
+La unidad de respaldo se apagó y una sala completa perdió sus estaciones justo antes de procesar el lote del día.,Hardware,2,energia
+"La UPS de mi puesto no retiene carga, aunque la estación trabaja con alimentación normal mientras la reemplazan.",Hardware,3,energia
+La UPS muestra una alerta de recambio preventivo y conserva la autonomía prevista.,Hardware,4,energia
+La única impresora industrial de identificación de sangre se trabó; no se pueden despachar unidades urgentes y no hay impresora compatible de respaldo.,Hardware,1,etiquetas
+Las impresoras de etiquetas de expedición están atascadas y todo el turno de envíos está esperando para salir hoy.,Hardware,2,etiquetas
+Mi impresora deja una marca en el borde; uso otra del piso para los documentos de entrega.,Hardware,3,etiquetas
+"La cubierta de una impresora de demostración está floja, pero imprime normalmente.",Hardware,4,etiquetas
+"Dejaron de girar los ventiladores del servidor de control, se apagó toda la planta y la protección térmica no permite reiniciarlo; no hay repuesto.",Hardware,1,temperatura_op
+El controlador térmico de la estación de producción falla y todo un equipo quedó sin su puesto para el lote del turno.,Hardware,2,temperatura_op
+Mi portátil se calienta después de una hora; uso la estación temporal mientras lo revisan.,Hardware,3,temperatura_op
+El ventilador de una máquina de prácticas hace un ruido leve; temperatura y operación son normales.,Hardware,4,temperatura_op
+"Los teclados físicos del único módulo de control de seguridad no responden, así que los operadores no pueden atender las alarmas activas ni usar otra consola.",Hardware,1,perifericos
+Se dañaron los lectores físicos de acceso del área de carga y el turno completo está detenido para las entregas de hoy.,Hardware,2,perifericos
+"El ratón de mi mesa tiene un botón roto, pero trabajo con un periférico de repuesto.",Hardware,3,perifericos
+Hay una tecla con la inscripción gastada en un teclado de reserva; todas las teclas funcionan.,Hardware,4,perifericos
+La única lectora de identificación del servicio de urgencias se rompió durante el turno y todas las validaciones esenciales se detuvieron sin alternativa.,Hardware,1,escaneo
+Los escáneres de las mesas de recepción fallaron y el equipo no puede registrar los paquetes que salen esta tarde.,Hardware,2,escaneo
+Mi escáner deja una franja en la imagen; puedo escanear documentos en el equipo de al lado.,Hardware,3,escaneo
+"El soporte exterior de un escáner de laboratorio tiene una grieta superficial, sin interferir en su uso.",Hardware,4,escaneo
+Una cuenta administrativa está operando sin autorización ahora mismo en varias sedes y la seguridad perdió el control del sistema central.,Seguridad,1,sesiones
+Hay accesos no autorizados confirmados en varias cuentas de facturación; es necesario contenerlos antes de procesar pagos hoy.,Seguridad,2,sesiones
+"Llegó un aviso de acceso a mi cuenta, pero soporte ya cerró la sesión y puedo seguir con la clave renovada.",Seguridad,3,sesiones
+El portal de capacitación enumera un dispositivo de laboratorio retirado en su ejemplo de auditoría.,Seguridad,4,sesiones
+El programa malicioso sigue cifrando archivos productivos en todas las sedes y los servicios esenciales ya dejaron de responder.,Seguridad,1,malware_op
+El antivirus confirmó infección en varias estaciones del área operativa; todo el turno está suspendido para revisar los equipos.,Seguridad,2,malware_op
+El antivirus aisló un adjunto en una estación; la persona puede seguir en un equipo limpio y no hay más alertas.,Seguridad,3,malware_op
+Una regla del antivirus generó un aviso informativo en el entorno de pruebas; el escaneo completo salió limpio.,Seguridad,4,malware_op
+Se están descargando expedientes clínicos de varias sedes desde una carpeta pública y el acceso sigue abierto pese al intento de contención.,Seguridad,1,exposicion
+Se comprobó exposición de documentos internos a un grupo externo y se necesita restringir el acceso antes de la entrega institucional.,Seguridad,2,exposicion
+Un documento de una sola oficina se compartió con otro equipo interno; se retiró el permiso y se solicita confirmar el alcance.,Seguridad,3,exposicion
+Una carpeta de práctica con archivos ficticios tiene un enlace antiguo que conviene retirar en la revisión periódica.,Seguridad,4,exposicion
+Una campaña de suplantación ya tomó control de cuentas privilegiadas en múltiples sedes y sigue enviando instrucciones de pago desde cuentas corporativas.,Seguridad,1,phishing_op
+La campaña de correo falso alcanzó a varios equipos y ya hay usuarios que ingresaron sus contraseñas; se necesita actuar hoy.,Seguridad,2,phishing_op
+"Recibí un enlace sospechoso, no lo abrí y el filtro ya lo retiró; puedo continuar trabajando.",Seguridad,3,phishing_op
+Quiero añadir un ejemplo de correo falso al material del próximo taller de capacitación.,Seguridad,4,phishing_op
+Alguien añadió administradores sin permiso en todos los sistemas centrales y está eliminando registros de producción activamente.,Seguridad,1,privilegios
+Se detectaron privilegios sin autorización en varias cuentas de nómina antes del lote de pagos del día.,Seguridad,2,privilegios
+Me asignaron lectura extra sobre una carpeta interna; el permiso se revocó y se solicita una verificación local.,Seguridad,3,privilegios
+Quedó obsoleta la descripción del rol de lectura en el manual de pruebas; los permisos efectivos son correctos.,Seguridad,4,privilegios
+La credencial de administración del sistema esencial se filtró y está siendo usada en vivo para modificar permisos y bloquear usuarios en varias sedes.,Seguridad,1,credenciales_op
+Se publicaron credenciales de varias cuentas de servicio y el equipo necesita rotarlas antes del procesamiento nocturno.,Seguridad,2,credenciales_op
+El monitoreo avisó de una credencial de prueba de acceso limitado; se rotó y se revisará la bitácora.,Seguridad,3,credenciales_op
+El manual de laboratorio hace referencia a una credencial ficticia descontinuada; se puede actualizar más adelante.,Seguridad,4,credenciales_op
+Deshabilitaron la protección de todos los servidores centrales y hay procesos no autorizados activos que ya detuvieron el servicio.,Seguridad,1,proteccion
+La protección quedó desactivada en varios puestos operativos y el equipo no puede regresar al turno hasta restablecerla.,Seguridad,2,proteccion
+Mi cliente de protección perdió una actualización; el escaneo manual está activo y tengo otro equipo para trabajar.,Seguridad,3,proteccion
+La etiqueta de estado del agente de protección en la guía interna quedó desactualizada; los equipos están protegidos.,Seguridad,4,proteccion
+Se detectó una transferencia activa de la base completa hacia un destino externo y varias sedes siguen enviando datos sin poder embargar la salida.,Seguridad,1,transferencia
+Varias cuentas descargaron expedientes fuera de horario; el equipo debe contener sus accesos antes de habilitar la jornada.,Seguridad,2,transferencia
+Una aplicación de pruebas generó una alerta de transferencia pequeña y el filtro la bloqueó; el resto opera bien.,Seguridad,3,transferencia
+El nombre de un destino ficticio aparece duplicado en una tabla de capacitación; sin efecto en el monitoreo.,Seguridad,4,transferencia
+Un interbloqueo general paralizó todas las ventas y la base central no acepta transacciones; no hay un nodo alterno disponible.,Base de datos,1,bloqueos_bd
+Varias escrituras de inventario esperan un bloqueo y el equipo no puede publicar el cierre de este turno.,Base de datos,2,bloqueos_bd
+Una consulta de informe queda bloqueada ocasionalmente; puedo obtener el dato desde la réplica de lectura.,Base de datos,3,bloqueos_bd
+El motor registró una espera corta en un ensayo nocturno; se pide revisar durante el próximo mantenimiento.,Base de datos,4,bloqueos_bd
+La base operativa principal perdió acceso a todos sus datos y la restauración de emergencia tampoco inicia; el servicio vital está detenido en todas las sedes.,Base de datos,1,restauracion_bd
+La restauración de los datos de facturación se detuvo y el equipo requiere ese respaldo para el cierre del día.,Base de datos,2,restauracion_bd
+No pude restaurar una copia de prueba en una instancia local; hay otra copia para completar la revisión.,Base de datos,3,restauracion_bd
+El manual de restauración todavía muestra el nombre anterior de un entorno de práctica.,Base de datos,4,restauracion_bd
+Una consulta defectuosa saturó el motor principal y ninguna transacción de producción se procesa en ninguna oficina; el servicio no tiene respaldo.,Base de datos,1,consultas_bd
+La consulta del balance diario agota el tiempo para todo el equipo y debe entregarse antes del cierre.,Base de datos,2,consultas_bd
+"Un informe tarda demasiado en mi consulta, pero puedo extraer los datos en tramos y terminar.",Base de datos,3,consultas_bd
+La consulta de un tablero de práctica podría optimizarse; su tiempo actual es aceptable.,Base de datos,4,consultas_bd
+Falló la replicación y luego se apagó el primario; todas las transacciones esenciales están detenidas y el nodo alterno no puede asumir el servicio.,Base de datos,1,replicacion_bd
+La réplica de la que dependen tres equipos está retrasada y no pueden generar los reportes obligatorios de hoy.,Base de datos,2,replicacion_bd
+Una réplica de pruebas lleva retraso leve; el primario funciona y puedo verificar los datos con él.,Base de datos,3,replicacion_bd
+El nombre de un nodo de réplica de laboratorio no coincide con su etiqueta en el inventario.,Base de datos,4,replicacion_bd
+El registro del motor se llenó y dejó de aceptar escrituras en toda producción; las operaciones esenciales están detenidas sin una base de respaldo.,Base de datos,1,espacio_bd
+La base de inventario agotó el espacio temporal y varios procesos urgentes del turno no pueden cerrar.,Base de datos,2,espacio_bd
+Mi consulta consume mucho espacio temporal; puedo dividirla para obtener resultados mientras ajustan el límite.,Base de datos,3,espacio_bd
+Un archivo de datos del ambiente de práctica se acerca al umbral preventivo sin producir fallas.,Base de datos,4,espacio_bd
+La migración de esquema dejó inutilizable la base de producción en todas las estaciones y la reversión de emergencia falló; el servicio continúa detenido.,Base de datos,1,esquema_bd
+El cambio de una columna bloqueó el lote de liquidaciones de esta tarde y varios operadores quedaron sin poder terminar.,Base de datos,2,esquema_bd
+El esquema nuevo rompe un informe interno; se puede seguir consultando la vista anterior mientras se corrige.,Base de datos,3,esquema_bd
+Quiero renombrar un campo ambiguo del esquema de pruebas; no tiene consumidores activos.,Base de datos,4,esquema_bd
+El motor de la base central cayó y los sistemas esenciales de todas las sedes están inoperantes; el nodo de respaldo tampoco responde.,Base de datos,1,servicio_bd
+La instancia de nómina no acepta conexiones de todo el departamento y los pagos del turno no se pueden procesar.,Base de datos,2,servicio_bd
+La conexión a la base de informes se corta para un analista; puede trabajar con la extracción de la mañana.,Base de datos,3,servicio_bd
+El alias de una instancia retirada se mantiene en un archivo de documentación sin uso.,Base de datos,4,servicio_bd
+"Se dañaron índices de la base de producción, están fallando todas las transacciones esenciales y no hay copia operativa para recuperar el servicio.",Base de datos,1,indices_bd
+La reconstrucción del índice impide al depósito facturar los envíos de varios turnos y vence el corte de hoy.,Base de datos,2,indices_bd
+"Un índice poco selectivo hace lenta mi búsqueda, pero puedo filtrar de otra manera y seguir trabajando.",Base de datos,3,indices_bd
+Un índice de un entorno de ensayos ya no se usa; se puede revisar en el próximo mantenimiento.,Base de datos,4,indices_bd
