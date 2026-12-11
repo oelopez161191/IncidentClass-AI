@@ -1,0 +1,501 @@
+descripcion,categoria,grupo
+El portátil pierde la señal inalámbrica al cerrar la puerta,Redes,1-wifi
+Me pide la clave del Wi-Fi una y otra vez,Redes,1-wifi
+La red inalámbrica desaparece cuando cambiamos de aula,Redes,1-wifi
+Solo el teléfono se desconecta del punto de acceso,Redes,1-wifi
+En la sala de reuniones el wifi marca una sola raya,Redes,1-wifi
+La oficina remota no conecta por VPN,Redes,1-vpn
+El túnel se corta en cuanto inicio la videollamada,Redes,1-vpn
+Desde casa abro el cliente VPN y queda negociando,Redes,1-vpn
+La conexión privada caduca a los pocos minutos,Redes,1-vpn
+Puedo navegar pero el concentrador VPN no responde,Redes,1-vpn
+El servidor responde por IP pero no por su nombre,Redes,1-dns
+La intranet dejó de resolver después del cambio de DNS,Redes,1-dns
+El navegador muestra dominio inexistente en páginas conocidas,Redes,1-dns
+Un equipo recibe una dirección vieja al consultar el nombre,Redes,1-dns
+Las consultas al resolvedor local terminan en espera agotada,Redes,1-dns
+El portátil se asigna una dirección automática inválida,Redes,1-dhcp
+Los equipos nuevos no reciben IP en esta sala,Redes,1-dhcp
+El proveedor del segmento agotó el rango DHCP,Redes,1-dhcp
+Al renovar el arrendamiento se pierde la puerta de enlace,Redes,1-dhcp
+Dos estaciones reciben la misma IP del servicio de asignación,Redes,1-dhcp
+El ping al edificio vecino tiene saltos de varios segundos,Redes,1-latencia
+La transferencia remota va a ratos y luego se queda quieta,Redes,1-latencia
+Las llamadas se entrecortan cuando se llena el enlace,Redes,1-latencia
+Se pierden paquetes entre los pisos dos y tres,Redes,1-latencia
+La latencia de Internet aumenta cada tarde,Redes,1-latencia
+Con wifi funciona pero por cable no navega,Redes,1-ethernet
+El indicador del puerto Ethernet no se enciende al conectar,Redes,1-ethernet
+El adaptador negocia a diez megabits con el conmutador,Redes,1-ethernet
+El enlace del escritorio sube y baja sin mover el cable,Redes,1-ethernet
+El portátil no detecta conexión por el puerto de pared,Redes,1-ethernet
+El tráfico a la sucursal sale por la puerta de enlace equivocada,Redes,1-rutas
+Las rutas nuevas no llegan a la oficina principal,Redes,1-rutas
+Una subred quedó aislada desde el cambio de router,Redes,1-rutas
+Los paquetes regresan por una ruta distinta y se cortan,Redes,1-rutas
+El salto entre los dos routers nunca alcanza su destino,Redes,1-rutas
+El teléfono recibe una IP del segmento de invitados,Redes,1-vlan
+Los equipos del mismo grupo quedaron en VLAN distintas,Redes,1-vlan
+En el enlace troncal falta la VLAN de voz,Redes,1-vlan
+Tras mover la impresora de puerto su segmento quedó inaccesible,Redes,1-vlan
+Las tramas etiquetadas se descartan al pasar al otro conmutador,Redes,1-vlan
+Toda la sede perdió acceso a Internet al mediodía,Redes,1-internet
+La intranet abre pero ningún sitio público responde,Redes,1-internet
+El módem del proveedor muestra el enlace externo caído,Redes,1-internet
+La navegación se corta durante varios minutos sin aviso,Redes,1-internet
+El tráfico sale por el respaldo y el circuito principal sigue inactivo,Redes,1-internet
+El proxy solicita iniciar sesión en cada página,Redes,1-proxy
+Los equipos con la configuración automática ya no navegan,Redes,1-proxy
+Un navegador ignora el servidor intermediario de la oficina,Redes,1-proxy
+El proxy devuelve tiempo agotado para cualquier página,Redes,1-proxy
+La lista de excepciones del proxy se aplica a sitios equivocados,Redes,1-proxy
+El portátil queda conectado al punto de acceso del pasillo anterior,Redes,1-roaming
+La videollamada se congela al pasar de un piso a otro,Redes,1-roaming
+El móvil tarda demasiado en saltar al punto inalámbrico más cercano,Redes,1-roaming
+Al caminar por el pasillo se renueva la conexión Wi-Fi,Redes,1-roaming
+El lector inalámbrico pierde red cuando cambia de zona,Redes,1-roaming
+El router no traduce las direcciones de la nueva subred,Redes,1-nat
+Desde fuera no llega tráfico al puerto publicado del servicio,Redes,1-nat
+La traducción de direcciones se queda sin sesiones disponibles,Redes,1-nat
+Dos servicios compiten por la misma redirección de puerto,Redes,1-nat
+El tráfico interno llega pero la respuesta no cruza el NAT,Redes,1-nat
+Con IPv4 carga la página pero por IPv6 se agota el tiempo,Redes,1-ipv6
+El router anuncia un prefijo IPv6 incorrecto a los portátiles,Redes,1-ipv6
+Los equipos del laboratorio no reciben dirección IPv6 global,Redes,1-ipv6
+El enlace del proveedor perdió su ruta IPv6 predeterminada,Redes,1-ipv6
+El equipo conserva un prefijo IPv6 que ya no pertenece a la sede,Redes,1-ipv6
+Los teléfonos IP no localizan la central,Redes,1-voip
+En las llamadas solo se escucha a una de las partes,Redes,1-voip
+La voz se pierde cuando comienza la copia por el enlace,Redes,1-voip
+Los paquetes de voz llegan fuera de orden,Redes,1-voip
+El teléfono de recepción se registra en la VLAN equivocada,Redes,1-voip
+Las páginas pequeñas abren pero las descargas grandes se congelan,Redes,1-mtu
+Los paquetes grandes no cruzan el túnel entre edificios,Redes,1-mtu
+Los pings cortos llegan y los largos se pierden,Redes,1-mtu
+La ruta hacia el segundo edificio descarta paquetes fragmentados,Redes,1-mtu
+Tras ajustar el tamaño de trama dejó de funcionar la transferencia remota,Redes,1-mtu
+La red de invitados queda en una pantalla de bienvenida en blanco,Redes,1-invitados
+El punto inalámbrico de visitas conecta y no da salida a internet,Redes,1-invitados
+El portal cautivo no aparece en los teléfonos,Redes,1-invitados
+Los códigos de acceso de invitados caducan al minuto,Redes,1-invitados
+La red de visitas se conecta pero el portal rechaza todos los equipos,Redes,1-invitados
+El enlace de fibra entre edificios registra cortes,Redes,1-fibra
+La luz de pérdida de señal está encendida en ambos extremos,Redes,1-fibra
+Después de mover el panel óptico la sede quedó sin enlace,Redes,1-fibra
+El transmisor óptico reporta señal demasiado débil,Redes,1-fibra
+Solo el circuito de fibra alterno transporta tráfico,Redes,1-fibra
+El tráfico entre sedes falla cuando uno de los segmentos alcanza su capacidad,Redes,1-monitor_red
+Los contadores del puerto muestran paquetes descartados,Redes,1-monitor_red
+El tablero de enlaces marca un aumento de retransmisiones,Redes,1-monitor_red
+El enlace de respaldo entró en servicio sin recuperar la comunicación,Redes,1-monitor_red
+Un puerto del conmutador genera errores cada vez que sube el tráfico,Redes,1-monitor_red
+No se alcanza el recurso de red desde el otro piso,Redes,1-compartidos
+La unidad compartida responde solo desde su misma subred,Redes,1-compartidos
+Desde la sucursal no puedo montar la carpeta remota,Redes,1-compartidos
+El equipo se desconecta del recurso compartido cuando cambia de enlace,Redes,1-compartidos
+Las estaciones nuevas no encuentran el servidor de archivos en la red,Redes,1-compartidos
+El equipo no consigue contactar al servidor de hora de la intranet,Redes,1-tiempo_red
+El tráfico de sincronización termina en espera agotada,Redes,1-tiempo_red
+El reloj se corrige solo al cambiar el equipo de segmento,Redes,1-tiempo_red
+Las respuestas del servicio de hora no cruzan el router,Redes,1-tiempo_red
+La sincronización por red falla en toda la sucursal,Redes,1-tiempo_red
+El editor se cierra al abrir la ventana de impresión,Software,2-cierre
+La aplicación de escritorio desaparece al guardar,Software,2-cierre
+El programa de inventario se congela después de iniciar,Software,2-cierre
+Al cambiar de pestaña se termina la aplicación,Software,2-cierre
+La calculadora se cierra al pegar un valor largo,Software,2-cierre
+El instalador se detiene en el paso de selección de carpeta,Software,2-instalacion
+La instalación del lector no termina en ningún equipo,Software,2-instalacion
+No puedo instalar la extensión desde el catálogo de herramientas,Software,2-instalacion
+El asistente vuelve al inicio cuando acepto la licencia,Software,2-instalacion
+El paquete falla porque falta una biblioteca del programa,Software,2-instalacion
+Después de actualizar ya no abre el panel de preferencias,Software,2-actualizacion
+La actualización se descarga pero nunca se instala,Software,2-actualizacion
+La aplicación vuelve a su versión anterior en cada inicio,Software,2-actualizacion
+El asistente de actualización se queda revisando versiones,Software,2-actualizacion
+El parche dejó deshabilitado el menú de exportación,Software,2-actualizacion
+El reporte exportado a PDF sale sin los encabezados,Software,2-exportacion
+La aplicación genera un documento vacío al exportar,Software,2-exportacion
+El asistente de exportación cambia la extensión equivocada,Software,2-exportacion
+El archivo descargado pierde los decimales que muestra la pantalla,Software,2-exportacion
+La función de exportar omite la última página del informe,Software,2-exportacion
+El botón de confirmar no responde dentro del formulario,Software,2-interfaz
+Los campos del menú se cortan al maximizar la ventana,Software,2-interfaz
+El cuadro de diálogo desaparece antes de elegir una opción,Software,2-interfaz
+La barra lateral se queda abierta y cubre el contenido,Software,2-interfaz
+Las opciones del desplegable aparecen fuera de la pantalla,Software,2-interfaz
+El editor abre el documento y pierde las tablas,Software,2-formatos
+El programa dice que el formato del video no es compatible,Software,2-formatos
+Al importar el archivo cambia los acentos por símbolos,Software,2-formatos
+La aplicación interpreta la coma decimal como texto,Software,2-formatos
+La herramienta no puede leer los documentos de la versión anterior,Software,2-formatos
+El programa restablece el idioma cada vez que se abre,Software,2-preferencias
+La aplicación ignora la carpeta de trabajo seleccionada,Software,2-preferencias
+El panel de ajustes no conserva las opciones marcadas,Software,2-preferencias
+El perfil de la aplicación pierde los atajos personalizados,Software,2-preferencias
+La herramienta vuelve al tema anterior después de guardar,Software,2-preferencias
+Desde esa aplicación la vista previa aparece en blanco,Software,2-impresion_app
+El programa imprime páginas pares aunque elegí todas,Software,2-impresion_app
+Al imprimir un formulario salen mal los márgenes configurados,Software,2-impresion_app
+La aplicación no permite elegir orientación horizontal,Software,2-impresion_app
+El listado sale recortado solo cuando se imprime desde inventario,Software,2-impresion_app
+El programa no inicia después de instalar la nueva versión del sistema,Software,2-compatibilidad
+El complemento sólo abre con una versión anterior del editor,Software,2-compatibilidad
+La pantalla de configuración se desordena en ese navegador,Software,2-compatibilidad
+El programa indica que requiere una biblioteca no disponible,Software,2-compatibilidad
+El cliente antiguo no interpreta los archivos que crea el moderno,Software,2-compatibilidad
+El icono abre la pantalla inicial y se queda cargando,Software,2-inicio
+El lanzador no encuentra el ejecutable de la aplicación,Software,2-inicio
+El programa muestra un error de inicialización al arrancar,Software,2-inicio
+La aplicación se abre dos veces al iniciar sesión,Software,2-inicio
+El cliente inicia en blanco hasta reiniciar su proceso,Software,2-inicio
+El servicio de notificaciones se detiene al procesar avisos,Software,2-servicio_app
+El proceso de sincronización se queda detenido en la misma tarea,Software,2-servicio_app
+La cola del servicio de documentos deja de avanzar cada noche,Software,2-servicio_app
+El servicio de reportes no arranca por un parámetro inválido,Software,2-servicio_app
+El proceso de la aplicación se reinicia cuando recibe una solicitud,Software,2-servicio_app
+El buscador de la aplicación no encuentra títulos existentes,Software,2-busqueda_app
+La lista filtrada vuelve a mostrar todos los elementos,Software,2-busqueda_app
+El programa devuelve cero coincidencias al buscar con tildes,Software,2-busqueda_app
+El panel de búsqueda ignora el rango de fechas,Software,2-busqueda_app
+El botón para borrar filtros deja el listado en blanco,Software,2-busqueda_app
+Deshacer el cambio quita dos líneas en lugar de una,Software,2-edicion
+El editor duplica la selección al cortar y pegar,Software,2-edicion
+La aplicación reemplaza texto fuera del intervalo marcado,Software,2-edicion
+El formulario elimina valores al cambiar a otro campo,Software,2-edicion
+El cursor se mueve al principio cuando agrego una línea,Software,2-edicion
+La aplicación repite el aviso aunque lo marqué como leído,Software,2-notificaciones_app
+El recordatorio se muestra una hora antes de lo configurado,Software,2-notificaciones_app
+El programa dejó de avisar cuando termina un proceso,Software,2-notificaciones_app
+Los avisos aparecen sin descripción dentro del panel,Software,2-notificaciones_app
+Al silenciar una notificación se silencian todas,Software,2-notificaciones_app
+El programa cambia el día y el mes en el calendario,Software,2-fechas
+La aplicación no acepta el último día de febrero,Software,2-fechas
+El selector de fecha salta al año anterior,Software,2-fechas
+El reloj del programa muestra la zona horaria incorrecta,Software,2-fechas
+El informe de la aplicación imprime fechas distintas a las del formulario,Software,2-fechas
+El reproductor no muestra los subtítulos seleccionados,Software,2-multimedia
+El audio se adelanta a la imagen al aumentar la velocidad,Software,2-multimedia
+El editor corta el inicio de una pista al guardar,Software,2-multimedia
+La aplicación abre el video girado aunque el archivo está derecho,Software,2-multimedia
+El mezclador vuelve a bajar el volumen de una pista al reproducir,Software,2-multimedia
+El programa rechaza una licencia vigente después de actualizar,Software,2-licencia
+El asistente de activación vuelve siempre al primer paso,Software,2-licencia
+El cliente no lee el archivo local de licencia,Software,2-licencia
+El programa arranca en modo de prueba con la licencia instalada,Software,2-licencia
+El aviso de renovación reaparece aunque ya se completó el asistente,Software,2-licencia
+La tecla del menú ejecuta una acción diferente a la indicada,Software,2-atajos
+El editor ignora los atajos después de abrir un diálogo,Software,2-atajos
+Dos comandos del programa quedaron asignados a la misma combinación,Software,2-atajos
+Las teclas de navegación no mueven el foco entre campos,Software,2-atajos
+El atajo cambia de pestaña aunque el cuadro de edición está abierto,Software,2-atajos
+El total del reporte no coincide con lo que muestra el resumen,Software,2-informes_app
+La leyenda de la gráfica asigna los colores a series equivocadas,Software,2-informes_app
+El informe de la aplicación muestra páginas repetidas,Software,2-informes_app
+El resumen no agrupa correctamente los registros por mes,Software,2-informes_app
+El asistente de reportes recorta el título de cada sección,Software,2-informes_app
+El texto del programa no cambia con el tamaño seleccionado,Software,2-accesibilidad_app
+La aplicación no anuncia el resultado al lector de pantalla,Software,2-accesibilidad_app
+El orden de tabulación salta el botón de aceptar,Software,2-accesibilidad_app
+La ventana ignora el contraste elegido en preferencias,Software,2-accesibilidad_app
+No puedo cerrar el diálogo con el teclado,Software,2-accesibilidad_app
+El monitor se apaga aunque el equipo sigue funcionando,Hardware,3-pantalla
+Aparecen líneas verticales en la pantalla desde el encendido,Hardware,3-pantalla
+La imagen cambia de color al mover el conector,Hardware,3-pantalla
+El panel tiene una mancha que crece cada día,Hardware,3-pantalla
+El monitor no enciende ni muestra el indicador de alimentación,Hardware,3-pantalla
+El disco hace clics repetidos al encender el equipo,Hardware,3-disco
+El sistema de diagnóstico indica sectores defectuosos en la unidad,Hardware,3-disco
+Golpearon la laptop y su almacenamiento dejó de detectarse,Hardware,3-disco
+El disco externo se calienta mucho y se desconecta,Hardware,3-disco
+La unidad se reconoce solo si se mueve su conector,Hardware,3-disco
+La batería se descarga en minutos tras quitar el cargador,Hardware,3-bateria
+La portátil se apaga con el indicador de carga a la mitad,Hardware,3-bateria
+El diagnóstico muestra capacidad de batería muy reducida,Hardware,3-bateria
+El equipo funciona enchufado pero no prende con batería,Hardware,3-bateria
+La batería está deformada y levantó la carcasa,Hardware,3-bateria
+El equipo de escritorio no enciende con una toma que funciona,Hardware,3-fuente
+La fuente desprende olor a quemado al conectar corriente,Hardware,3-fuente
+El equipo se apaga al conectar otro componente,Hardware,3-fuente
+Se oyó un chasquido en la fuente y la torre quedó apagada,Hardware,3-fuente
+La alimentación se interrumpe al tocar el cable de corriente,Hardware,3-fuente
+La tecla de espacio se queda hundida,Hardware,3-teclado
+Varias teclas dejaron de responder tras derramar agua,Hardware,3-teclado
+El teclado produce pulsaciones dobles en dos letras,Hardware,3-teclado
+Una fila del teclado no registra ninguna tecla,Hardware,3-teclado
+Se rompió el conector del teclado al retirar el equipo,Hardware,3-teclado
+El botón izquierdo del ratón se quedó atorado,Hardware,3-raton
+La rueda gira pero no mueve el contenido en ningún equipo,Hardware,3-raton
+El puntero se mueve únicamente si doblo el cable del ratón,Hardware,3-raton
+La luz del sensor del mouse no enciende,Hardware,3-raton
+El ratón inalámbrico pierde respuesta incluso con pilas nuevas,Hardware,3-raton
+La impresora hace ruido y no arrastra papel,Hardware,3-impresora
+El rodillo deja marcas repetidas en las hojas,Hardware,3-impresora
+La bandeja no encaja porque se rompió una pieza,Hardware,3-impresora
+El cartucho pierde tóner dentro de la impresora,Hardware,3-impresora
+El papel se atasca cada vez que pasa por el rodillo trasero,Hardware,3-impresora
+La computadora se apaga cuando el procesador se calienta,Hardware,3-temperatura
+El ventilador del portátil dejó de girar,Hardware,3-temperatura
+La torre alcanza temperaturas altas en reposo,Hardware,3-temperatura
+La rejilla expulsa aire caliente y se oye un roce de aspas,Hardware,3-temperatura
+El disipador está flojo y el equipo se apaga por temperatura,Hardware,3-temperatura
+El diagnóstico de memoria detecta errores en un módulo,Hardware,3-memoria
+La torre emite pitidos al instalar la segunda memoria,Hardware,3-memoria
+Un banco de RAM dejó de aparecer en el arranque,Hardware,3-memoria
+El equipo se reinicia cuando se usa el módulo nuevo,Hardware,3-memoria
+La trabilla de la ranura de memoria está quebrada,Hardware,3-memoria
+El conector USB frontal se mueve dentro de la carcasa,Hardware,3-usb
+Un dispositivo solo recibe corriente si se presiona hacia arriba,Hardware,3-usb
+Ninguna memoria funciona en ese puerto pero sí en los otros,Hardware,3-usb
+Se desprendió la pieza interna del puerto USB,Hardware,3-usb
+El adaptador de USB dejó de encender incluso en otro equipo,Hardware,3-usb
+La bocina de la derecha distorsiona a volumen bajo,Hardware,3-audio
+El micrófono desconecta al mover el cable del auricular,Hardware,3-audio
+El conector de audio ya no sostiene el enchufe,Hardware,3-audio
+Una bocina dejó de sonar después de la caída,Hardware,3-audio
+El micrófono emite ruido incluso conectado a otro equipo,Hardware,3-audio
+La cámara USB tiene dañado el conector,Hardware,3-camara
+La lente de la webcam quedó rayada,Hardware,3-camara
+La cámara deja de verse cuando se mueve el cable,Hardware,3-camara
+El soporte de la cámara se partió durante el traslado,Hardware,3-camara
+La webcam no enciende en ningún computador,Hardware,3-camara
+La bisagra izquierda de la portátil está floja,Hardware,3-bisagra
+Al abrir la pantalla se levanta el borde de la carcasa,Hardware,3-bisagra
+La tapa del equipo no se mantiene abierta,Hardware,3-bisagra
+La cubierta se agrietó junto a la bisagra,Hardware,3-bisagra
+La pantalla se inclina sola por desgaste del soporte,Hardware,3-bisagra
+El cargador deja de entregar corriente al doblar su cable,Hardware,3-cargador
+La punta del adaptador de corriente está quemada,Hardware,3-cargador
+El cargador emite un zumbido y se calienta demasiado,Hardware,3-cargador
+El indicador de corriente se apaga al conectar el portátil,Hardware,3-cargador
+La clavija del adaptador quedó deformada después de la caída,Hardware,3-cargador
+La placa base tiene un conector roto,Hardware,3-placa
+El equipo encendía hasta que se dañó el zócalo del procesador,Hardware,3-placa
+Se aprecian componentes quemados en la placa,Hardware,3-placa
+Los conectores de la placa quedaron corroídos tras el derrame,Hardware,3-placa
+El panel de diagnóstico señala un fallo físico de la placa principal,Hardware,3-placa
+Aparecen puntos de colores desde el arranque con la tarjeta instalada,Hardware,3-grafica
+El ventilador de la tarjeta de video está trabado,Hardware,3-grafica
+El conector de salida de video se hundió en la tarjeta,Hardware,3-grafica
+Desaparece la imagen con esa tarjeta y vuelve al sustituirla,Hardware,3-grafica
+La tarjeta de video ya no es detectada en dos equipos,Hardware,3-grafica
+El proyector enciende y apaga la lámpara al instante,Hardware,3-proyector
+La lámpara perdió brillo en una parte del cuadro,Hardware,3-proyector
+El ventilador del proyector vibra y se detiene,Hardware,3-proyector
+El conector de video del proyector se aflojó,Hardware,3-proyector
+El proyector marca fin de vida de la lámpara y queda oscuro,Hardware,3-proyector
+El escáner se queda trabado en mitad del recorrido,Hardware,3-escaner
+La imagen escaneada muestra una franja por vidrio rayado,Hardware,3-escaner
+El alimentador del escáner toma tres hojas juntas,Hardware,3-escaner
+La tapa del escáner no cierra por una bisagra rota,Hardware,3-escaner
+El carro del escáner hace un golpe en cada regreso,Hardware,3-escaner
+El botón de encendido quedó metido en la carcasa,Hardware,3-botones
+Hay que presionar el botón de reinicio varias veces para que responda,Hardware,3-botones
+El interruptor físico del equipo se rompió,Hardware,3-botones
+El botón de expulsión de la unidad está trabado,Hardware,3-botones
+El pulsador perdió el resorte después de la limpieza,Hardware,3-botones
+El respaldo eléctrico se apaga inmediatamente al cortar corriente,Hardware,3-ups
+La unidad UPS emite un pitido y marca batería agotada,Hardware,3-ups
+El UPS no enciende aunque la toma de pared funciona,Hardware,3-ups
+Las tomas del respaldo dejan de alimentar al mover el enchufe,Hardware,3-ups
+El respaldo encendió una alarma de falla interna tras el corte,Hardware,3-ups
+Llegó un correo falso que solicita confirmar la contraseña,Seguridad,4-phishing
+El mensaje se hace pasar por soporte e incluye un enlace de inicio de sesión,Seguridad,4-phishing
+Varios usuarios recibieron una invitación sospechosa a verificar su cuenta,Seguridad,4-phishing
+La página enlazada desde el correo imita el portal interno,Seguridad,4-phishing
+El mensaje de supuesta nómina pide ingresar credenciales en un formulario extraño,Seguridad,4-phishing
+El antivirus aisló un programa malicioso en el equipo,Seguridad,4-malware
+La protección del endpoint detectó un archivo infectado,Seguridad,4-malware
+Apareció una alerta por un ejecutable malicioso en descargas,Seguridad,4-malware
+El antivirus bloqueó una extensión que intentaba ejecutarse,Seguridad,4-malware
+Varios equipos muestran la misma alerta de infección,Seguridad,4-malware
+Se registraron accesos a la cuenta desde un dispositivo desconocido,Seguridad,4-cuenta
+La persona usuaria recibió avisos de inicio de sesión que no reconoce,Seguridad,4-cuenta
+Hay una sesión activa en la cuenta de un empleado ausente,Seguridad,4-cuenta
+Alguien accedió a la cuenta fuera del horario habitual,Seguridad,4-cuenta
+Apareció un inicio de sesión de una ubicación que el usuario no reconoce,Seguridad,4-cuenta
+La cuenta se bloqueó tras muchos intentos de acceso no reconocidos,Seguridad,4-intentos
+El registro muestra intentos de ingreso repetidos en varias cuentas,Seguridad,4-intentos
+Hubo un aumento brusco de inicios fallidos de madrugada,Seguridad,4-intentos
+Una cuenta recibió solicitudes de autenticación cada minuto,Seguridad,4-intentos
+El equipo de seguridad detectó intentos de acceso repetidos contra el portal,Seguridad,4-intentos
+Un archivo confidencial quedó compartido públicamente,Seguridad,4-datos
+Un usuario vio datos de otra área sin estar autorizado,Seguridad,4-datos
+Encontraron documentos internos accesibles con un enlace público,Seguridad,4-datos
+Se envió un archivo restringido a un destinatario ajeno,Seguridad,4-datos
+El registro de acceso a documentos muestra lecturas no justificadas,Seguridad,4-datos
+Se detectó una contraseña compartida en un documento,Seguridad,4-credencial
+Una clave de servicio apareció en texto plano en un repositorio,Seguridad,4-credencial
+Un usuario informó que ingresó su contraseña en una página sospechosa,Seguridad,4-credencial
+Quedaron credenciales visibles en una captura compartida,Seguridad,4-credencial
+La credencial de una cuenta aparece en una alerta de exposición,Seguridad,4-credencial
+Llegaron aprobaciones multifactor que la persona no solicitó,Seguridad,4-mfa
+Una cuenta tiene un dispositivo de autenticación que nadie reconoce,Seguridad,4-mfa
+Se desactivó el segundo factor sin solicitud del titular,Seguridad,4-mfa
+La aplicación de autenticación pide aprobar accesos de madrugada,Seguridad,4-mfa
+El registro muestra un cambio no autorizado del método de verificación,Seguridad,4-mfa
+Varios documentos cambiaron de extensión y no abren tras una nota de rescate,Seguridad,4-ransomware
+El equipo muestra un mensaje que exige pago para recuperar archivos,Seguridad,4-ransomware
+La protección aisló un proceso que estaba cifrando archivos en masa,Seguridad,4-ransomware
+Las carpetas compartidas muestran archivos cifrados y una nota extorsiva,Seguridad,4-ransomware
+Se observa cifrado inesperado de documentos en distintos equipos,Seguridad,4-ransomware
+Alguien se hizo pasar por dirección para solicitar un pago,Seguridad,4-suplantacion
+Una cuenta falsa está pidiendo acceso a documentos del equipo,Seguridad,4-suplantacion
+Recibimos una llamada de falso soporte que pide un código de verificación,Seguridad,4-suplantacion
+Llegó una solicitud de cambio bancario de un remitente que se hace pasar por un proveedor,Seguridad,4-suplantacion
+Un perfil falso usa el nombre de un compañero para pedir datos reservados,Seguridad,4-suplantacion
+Un usuario recibió privilegios de administrador sin aprobación,Seguridad,4-permisos
+Los permisos de una carpeta protegida se ampliaron sin cambio autorizado,Seguridad,4-permisos
+Se detectó una nueva cuenta privilegiada que nadie solicitó,Seguridad,4-permisos
+Un permiso temporal de lectura ahora permite borrar documentos,Seguridad,4-permisos
+Una cuenta sin relación con el área figura como propietaria de un recurso restringido,Seguridad,4-permisos
+Detectaron transferencias salientes de archivos sensibles hacia un destino externo,Seguridad,4-exfiltracion
+Una cuenta descargó cientos de documentos restringidos fuera de su horario habitual,Seguridad,4-exfiltracion
+El sistema de protección bloqueó el envío de información confidencial,Seguridad,4-exfiltracion
+Los registros muestran una exportación no autorizada de datos,Seguridad,4-exfiltracion
+Aparece una copia de archivos internos en un servicio externo no autorizado,Seguridad,4-exfiltracion
+Apareció un programa desconocido que se inicia sin consentimiento,Seguridad,4-actividad_endpoint
+El equipo de protección notificó actividad anómala de un proceso,Seguridad,4-actividad_endpoint
+El registro muestra que se desactivó la protección sin autorización,Seguridad,4-actividad_endpoint
+Detectaron cambios inesperados en la configuración de seguridad del equipo,Seguridad,4-actividad_endpoint
+Se conectó un almacenamiento externo y apareció una alerta de copia no autorizada,Seguridad,4-actividad_endpoint
+Hay sesiones válidas abiertas después del cierre de una cuenta,Seguridad,4-sesion
+Un usuario reportó actividad en su sesión mientras tenía apagado el equipo,Seguridad,4-sesion
+Se observan dos sesiones incompatibles para la misma cuenta,Seguridad,4-sesion
+La sesión de un operador realizó cambios que desconoce,Seguridad,4-sesion
+La plataforma registró reutilización inesperada de una sesión,Seguridad,4-sesion
+Apareció contenido alterado en una página que nadie autorizó a editar,Seguridad,4-integridad
+La verificación de integridad alerta sobre cambios en archivos protegidos,Seguridad,4-integridad
+El archivo publicado no coincide con la copia aprobada,Seguridad,4-integridad
+Se borraron registros de auditoría sin una tarea autorizada,Seguridad,4-integridad
+Detectaron cambios en documentos firmados después de su aprobación,Seguridad,4-integridad
+El certificado usado por un servicio fue emitido a un tercero desconocido,Seguridad,4-certificados
+El navegador advierte del certificado de un sitio que imita el portal,Seguridad,4-certificados
+Apareció un certificado raíz no autorizado en el equipo,Seguridad,4-certificados
+Se detectó una clave privada expuesta en una carpeta pública,Seguridad,4-certificados
+Un servicio presenta una identidad distinta a la esperada,Seguridad,4-certificados
+Una cuenta de un exempleado conserva acceso activo,Seguridad,4-revocacion
+El invitado mantiene permisos después de que terminó el proyecto,Seguridad,4-revocacion
+Se detectó acceso con un token declarado revocado,Seguridad,4-revocacion
+Una credencial temporal sigue habilitada fuera de su vigencia,Seguridad,4-revocacion
+El dispositivo dado de baja aparece autenticado en el portal,Seguridad,4-revocacion
+El filtro detectó un adjunto sospechoso en una cadena interna,Seguridad,4-mensajes
+Un buzón empezó a mandar mensajes que nadie escribió,Seguridad,4-mensajes
+Apareció una regla desconocida que reenvía todos los correos,Seguridad,4-mensajes
+El buzón remite mensajes corporativos a una dirección externa no aprobada,Seguridad,4-mensajes
+Un enlace incluido en una notificación fue bloqueado por la protección de correo,Seguridad,4-mensajes
+La alerta muestra software de control remoto no autorizado,Seguridad,4-inventario_seg
+Un equipo desconocido aparece registrado en el inventario sin aprobación,Seguridad,4-inventario_seg
+Se instaló una extensión con permisos para leer datos sensibles,Seguridad,4-inventario_seg
+Una herramienta no aprobada solicita permisos administrativos,Seguridad,4-inventario_seg
+Se incorporó un dispositivo sin pasar el control de acceso establecido,Seguridad,4-inventario_seg
+El sistema de auditoría detectó una escalación de privilegios no autorizada,Seguridad,4-auditoria
+Varios eventos de acceso desaparecieron del registro,Seguridad,4-auditoria
+Se registraron lecturas de un expediente por una cuenta ajena,Seguridad,4-auditoria
+El monitoreo alertó por uso inesperado de una cuenta de servicio,Seguridad,4-auditoria
+Las políticas de registro se desactivaron sin orden de cambio,Seguridad,4-auditoria
+Se extravió una portátil con archivos corporativos locales,Seguridad,4-dispositivo_perdido
+Un teléfono corporativo perdido sigue conectado a la cuenta,Seguridad,4-dispositivo_perdido
+Se reportó el robo de un dispositivo con acceso a información interna,Seguridad,4-dispositivo_perdido
+Falta una unidad portátil que contenía documentos restringidos,Seguridad,4-dispositivo_perdido
+Una credencial física se perdió y se detectó un intento de uso,Seguridad,4-dispositivo_perdido
+La consulta SQL tarda minutos en devolver pocas filas,Base de datos,5-consultas
+Un SELECT devuelve resultados duplicados tras unir dos tablas,Base de datos,5-consultas
+Una consulta SQL dejó de reconocer un alias de columna,Base de datos,5-consultas
+La consulta devuelve cero filas al filtrar valores nulos,Base de datos,5-consultas
+El motor SQL muestra un error de sintaxis al ordenar el resultado,Base de datos,5-consultas
+El procedimiento almacenado devuelve un error con el parámetro de fecha,Base de datos,5-procedimientos
+El motor no encuentra el procedimiento invocado por el proceso nocturno,Base de datos,5-procedimientos
+Una llamada a un procedimiento almacenado dejó una transacción abierta,Base de datos,5-procedimientos
+La rutina almacenada no genera el resultado de salida esperado,Base de datos,5-procedimientos
+La ejecución del procedimiento se detiene en el punto de confirmación,Base de datos,5-procedimientos
+Una sesión del motor SQL bloquea las escrituras de inventario,Base de datos,5-bloqueos
+Varios procesos esperan que se libere un bloqueo de tabla,Base de datos,5-bloqueos
+Una consulta de actualización queda a la espera de otra transacción,Base de datos,5-bloqueos
+El motor informa un interbloqueo entre dos operaciones,Base de datos,5-bloqueos
+El bloqueo de filas no se libera después del cierre del proceso,Base de datos,5-bloqueos
+El plan de ejecución dejó de usar el índice de fecha,Base de datos,5-indices
+Falla la creación de un índice único en la tabla de productos,Base de datos,5-indices
+Reconstruir el índice deja el motor sin espacio temporal,Base de datos,5-indices
+Una tabla grande perdió su índice de búsqueda por código,Base de datos,5-indices
+El índice nuevo no cubre las columnas consultadas por el reporte,Base de datos,5-indices
+El servicio del motor SQL no arranca después de reiniciar,Base de datos,5-disponibilidad_bd
+El motor de base de datos pasa a recuperación al iniciar,Base de datos,5-disponibilidad_bd
+Las conexiones al motor se rechazan porque se agotaron las sesiones,Base de datos,5-disponibilidad_bd
+El motor quedó en modo de solo lectura durante el cierre,Base de datos,5-disponibilidad_bd
+La instancia de base de datos no activa una base al iniciar,Base de datos,5-disponibilidad_bd
+La réplica de lectura acumula retraso respecto al primario,Base de datos,5-replicacion
+El motor informa una interrupción en el flujo de replicación,Base de datos,5-replicacion
+Las filas recién insertadas no llegan al nodo réplica,Base de datos,5-replicacion
+El nodo secundario no aplica las transacciones pendientes,Base de datos,5-replicacion
+La replicación falla al encontrar una clave duplicada en el destino,Base de datos,5-replicacion
+La copia de respaldo del motor falla al leer un archivo de datos,Base de datos,5-copias_bd
+El respaldo lógico omite una tabla al terminar,Base de datos,5-copias_bd
+El motor rechaza la restauración por versión incompatible,Base de datos,5-copias_bd
+La restauración de la base se queda en estado pendiente,Base de datos,5-copias_bd
+El respaldo transaccional no encuentra la cadena anterior,Base de datos,5-copias_bd
+La migración SQL falla al cambiar el tipo de una columna,Base de datos,5-migracion_bd
+El esquema destino no tiene una restricción de clave esperada,Base de datos,5-migracion_bd
+La migración no puede copiar datos a la columna nueva,Base de datos,5-migracion_bd
+El motor no permite renombrar una tabla referenciada,Base de datos,5-migracion_bd
+El cambio de esquema se revierte por un valor incompatible,Base de datos,5-migracion_bd
+Una transacción SQL se revierte aunque la operación indica éxito,Base de datos,5-transacciones
+El nivel de aislamiento impide leer filas recién confirmadas,Base de datos,5-transacciones
+La aplicación del lote deja transacciones sin confirmar en el motor,Base de datos,5-transacciones
+El motor devuelve un error al revertir al punto de guardado,Base de datos,5-transacciones
+La transacción supera el tiempo permitido de confirmación,Base de datos,5-transacciones
+La inserción viola una clave foránea de pedidos,Base de datos,5-restricciones
+El motor rechaza filas con códigos duplicados en una columna única,Base de datos,5-restricciones
+Se intentó guardar un valor nulo en una columna obligatoria,Base de datos,5-restricciones
+Falla la modificación de una restricción por datos existentes,Base de datos,5-restricciones
+El borrado se rechaza porque existen filas relacionadas,Base de datos,5-restricciones
+El disparador actualiza filas que no debería tocar,Base de datos,5-triggers
+El guardado SQL falla al iniciar un trigger de auditoría,Base de datos,5-triggers
+Un disparador dejó de ejecutarse al insertar registros,Base de datos,5-triggers
+El motor detecta ejecuciones recursivas del disparador,Base de datos,5-triggers
+El trigger de la tabla duplica el registro de cambios,Base de datos,5-triggers
+El archivo de datos del motor llegó a su tamaño máximo,Base de datos,5-almacenamiento_bd
+El registro de transacciones llenó todo el espacio asignado,Base de datos,5-almacenamiento_bd
+El motor no puede ampliar el área de almacenamiento temporal,Base de datos,5-almacenamiento_bd
+El espacio de tablas permanece lleno tras el borrado de filas,Base de datos,5-almacenamiento_bd
+El motor indica error al asignar una página nueva a la tabla,Base de datos,5-almacenamiento_bd
+Una vista SQL apunta a una columna que ya cambió de nombre,Base de datos,5-vistas
+El motor impide modificar datos mediante una vista de agregación,Base de datos,5-vistas
+La vista materializada conserva valores del día anterior,Base de datos,5-vistas
+La vista devuelve columnas en un orden distinto al documentado,Base de datos,5-vistas
+Falla la actualización de una vista que depende de otra tabla,Base de datos,5-vistas
+El motor rechaza convertir una cadena en número decimal,Base de datos,5-tipos
+La consulta interpreta una fecha como un valor fuera de rango,Base de datos,5-tipos
+La inserción falla porque el texto supera el tamaño de la columna,Base de datos,5-tipos
+El motor redondea valores al guardar por la escala del campo,Base de datos,5-tipos
+El lote SQL intenta combinar columnas de tipos incompatibles,Base de datos,5-tipos
+El optimizador usa una estimación incorrecta del número de filas,Base de datos,5-estadisticas
+La consulta perdió rendimiento después de quedar desactualizadas las estadísticas,Base de datos,5-estadisticas
+El motor no puede actualizar estadísticas por falta de espacio temporal,Base de datos,5-estadisticas
+El plan elige una unión lenta para el volumen real de datos,Base de datos,5-estadisticas
+La estimación de filas cambia después del mantenimiento de estadísticas,Base de datos,5-estadisticas
+El chequeo de consistencia del motor encuentra páginas dañadas,Base de datos,5-integridad_bd
+El motor detecta una diferencia entre el índice y la tabla,Base de datos,5-integridad_bd
+Una verificación de base de datos termina con errores de integridad,Base de datos,5-integridad_bd
+El motor no puede leer una página durante la revisión del archivo de datos,Base de datos,5-integridad_bd
+El diagnóstico SQL indica corrupción en una estructura de almacenamiento,Base de datos,5-integridad_bd
+El motor no encuentra una partición para la fecha ingresada,Base de datos,5-particiones
+Una consulta a la tabla particionada lee segmentos innecesarios,Base de datos,5-particiones
+El intento de separar una partición falla por una restricción,Base de datos,5-particiones
+El lote de SQL escribe registros en el segmento de fechas equivocado,Base de datos,5-particiones
+El motor rechaza agregar una partición que se superpone a otra,Base de datos,5-particiones
+Una secuencia SQL volvió a generar un identificador existente,Base de datos,5-secuencias
+El motor informa que se agotó el rango de la secuencia,Base de datos,5-secuencias
+El valor inicial de la secuencia quedó por debajo del último registro,Base de datos,5-secuencias
+La columna de identidad salta valores después de la importación,Base de datos,5-secuencias
+El motor no encuentra la secuencia asociada a una columna,Base de datos,5-secuencias
+El motor informa un conflicto de colación al unir tablas,Base de datos,5-comparacion_texto
+Una consulta SQL ordena diferente los nombres con tildes,Base de datos,5-comparacion_texto
+El filtro ignora las diferencias entre mayúsculas por la colación,Base de datos,5-comparacion_texto
+La importación cambia caracteres por codificación de la base,Base de datos,5-comparacion_texto
+No se pueden comparar dos columnas por su configuración de intercalación,Base de datos,5-comparacion_texto
+El grupo de conexiones de la base se queda sin sesiones libres,Base de datos,5-sesiones_bd
+La sesión SQL se desconecta al alcanzar el límite de inactividad,Base de datos,5-sesiones_bd
+El motor devuelve demasiadas conexiones al servicio de informes,Base de datos,5-sesiones_bd
+Una sesión en reposo consume recursos del motor durante horas,Base de datos,5-sesiones_bd
+El cliente pierde la conexión al motor mientras la consulta sigue activa,Base de datos,5-sesiones_bd
